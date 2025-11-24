@@ -17,7 +17,7 @@
             <!-- Connexion -->
             <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/gestion_commande?createDatabaseIfNotExist=true"/>
             <property name="jakarta.persistence.jdbc.user" value="root"/>
-            <property name="jakarta.persistence.jdbc.password" value="root"/>
+            <property name="jakarta.persistence.jdbc.password" value=""/>
             <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
 
             <!-- Generation du schéma -->
